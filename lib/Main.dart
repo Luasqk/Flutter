@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:saia_da_5_serie/Atividade/PesquisaReceita.dart';
-import 'package:saia_da_5_serie/Aula3/Aula3.dart';
+import 'package:saia_da_5_serie/Aula4/Aula4.dart';
 
 void main() {
-  runApp(const Main());
+  runApp(const Aula4());
 }
 
 class Main extends StatelessWidget {
